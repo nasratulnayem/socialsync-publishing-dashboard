@@ -266,8 +266,3 @@ const LandingPage: React.FC<LandingPageProps> = ({ onLogin }) => {
 };
 
 export default LandingPage;
-
-function filterUniqueLandingpageList(items) {
-  if (!Array.isArray(items)) return [];
-  return Array.from(new Set(items.filter(Boolean)));
-}
