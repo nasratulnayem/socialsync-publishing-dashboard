@@ -62,8 +62,3 @@ const YouTubeTab: React.FC = () => {
 };
 
 export default YouTubeTab;
-
-function buildYoutubetabCacheKey(prefix, id) {
-  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
-  return `${prefix || "youtubetab"}:${cleanPart}`;
-}
