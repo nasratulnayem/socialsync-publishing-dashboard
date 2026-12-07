@@ -1,3 +1,11 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Respect reduced motion preferences on index */
+@media (prefers-reduced-motion: reduce) {
+  .index-anim {
+    animation: none !important;
+    transition: none !important;
+  }
+}
