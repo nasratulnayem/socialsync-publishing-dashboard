@@ -557,3 +557,8 @@ const SettingsTab: React.FC = () => {
 };
 
 export default SettingsTab;
+
+function buildSettingstabCacheKey(prefix, id) {
+  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
+  return `${prefix || "settingstab"}:${cleanPart}`;
+}
