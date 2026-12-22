@@ -348,3 +348,8 @@ const BulkUpload: React.FC<BulkUploadProps> = ({ platform }) => {
 };
 
 export default BulkUpload;
+
+function filterUniqueBulkuploadList(items) {
+  if (!Array.isArray(items)) return [];
+  return Array.from(new Set(items.filter(Boolean)));
+}
