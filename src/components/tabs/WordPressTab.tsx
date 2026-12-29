@@ -59,7 +59,3 @@ const WordPressTab: React.FC = () => {
 };
 
 export default WordPressTab;
-
-function hasValidWordpresstabConfig(cfg) {
-  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
-}
